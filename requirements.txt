@@ -1,0 +1,2 @@
+polars==1.32.2
+xlsxwriter==3.2.5
